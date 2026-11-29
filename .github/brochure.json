@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Rogue Trader Brevity",
+  "kind": "mod",
+  "tagline": "All of Rogue Trader's story, in a third of the reading.",
+  "summary": "A Warhammer 40,000: Rogue Trader mod that swaps the game's dialogue for shorter rewrites at runtime: about 1.28 million words down to 441 thousand, base game and all three story DLCs, with every choice, skill check and story beat intact.",
+  "pitchTitle": "Same story. Far less scrolling.",
+  "pitch": [
+    "Rogue Trader has some of the longest dialogue in any CRPG. Characters often take a full paragraph to say something that fits in a sentence. Brevity rewrites the game's dialogue to be shorter while keeping what happens, what each character wants and every choice you make: about 85 hours of reading becomes roughly 29.",
+    "NPC lines and narration lose about 70% of their words. Your answer options lose about 43%, kept deliberately closer to the original so you always know what you are choosing. Version 3.0.0 reviewed the shortened lines again so they read as fluent English in each speaker's own voice, with in-setting words restored.",
+    "Nothing on disk changes. When the English text loads, the mod writes the shorter lines into the game's localization pack in memory. Press Ctrl+F10 to switch it off and the original text is back at once, even mid-conversation. It never touches your saves, so it is safe to add or remove at any point in a playthrough."
+  ],
+  "audience": [
+    { "title": "Players who skim anyway", "text": "Keep up with the plot and your companions without wading through paragraphs of stage direction." },
+    { "title": "Second playthroughs", "text": "Revisit the story and make different choices without rereading every speech at full length." },
+    { "title": "Players new to English", "text": "Shorter, plainer sentences are easier to follow, while names, glossary links and game terms stay in place." },
+    { "title": "Modders", "text": "The export, simplify and overlay pipeline is open source and documented, from blueprint extraction to the runtime mod." }
+  ],
+  "features": [
+    { "title": "39,650 lines rewritten", "text": "The base game (26,867 lines) and all three story DLCs: Void Shadows, Lex Imperialis and The Infinite Museion. DLC lines apply when you own the DLC." },
+    { "title": "Only the text changes", "text": "Every choice, skill check, conviction shift and consequence is untouched, and answer tags such as skill checks stay exactly as they were." },
+    { "title": "Live toggle", "text": "Ctrl+F10 switches between short and full text, even mid-conversation, so you can read a scene you care about in full." },
+    { "title": "Save-safe", "text": "The text is swapped in memory while the game runs. Your saves and the game's files are never written." },
+    { "title": "Game markup kept", "text": "Your name, gendered words and glossary links work as normal; a rewrite that breaks a markup token is rejected by script." },
+    { "title": "Voices untouched", "text": "Voiced lines still play the full original audio; most of the game's dialogue is unvoiced." },
+    { "title": "Reproducible pipeline", "text": "`DialogueExport` reads every cue and answer from Owlcat's modding template, `DialogueSimplify` sends each conversation to Claude, and results are cached by text hash so game patches only resend changed lines." },
+    { "title": "Every change on record", "text": "Each release has its own list of changed lines, rebuilt from an append-only cache." }
+  ],
+  "stepsTitle": "How the shorter text is made",
+  "steps": [
+    { "title": "Export", "text": "`tools/DialogueExport` turns every NPC line and player answer into one JSONL row with its speaker, conversation, skill check and voice flag." },
+    { "title": "Simplify", "text": "`tools/DialogueSimplify` sends whole conversations to Claude with length targets per line type, through the Message Batches API at half price." },
+    { "title": "Check", "text": "Lines that come back missing, empty or with different markup tokens are rejected and kept aside for a retry." },
+    { "title": "Overlay", "text": "`src/BrevityMod`, a Unity Mod Manager mod, loads the shortened text over the game's English pack at runtime." }
+  ],
+  "quickstart": {
+    "title": "Build the overlay mod from source",
+    "text": "Needs Mods.RogueTrader.Shared checked out beside this repo. The simplify step needs your own Anthropic key; players only need the Nexus download.",
+    "lang": "powershell",
+    "code": "dotnet run -c Release --project tools/DialogueExport -- --out dialogue.jsonl\n$env:ANTHROPIC_API_KEY = '<YOUR_API_KEY>'\ndotnet run --project tools/DialogueSimplify -- --in dialogue.jsonl --dry-run\ndotnet build src/BrevityMod"
+  },
+  "screenshots": [
+    { "src": "docs/nexus/example-1-governor-objects.png", "caption": "Governor Medineh objects: 85 words down to 11. The answer options are shorter too.", "alt": "The same Rogue Trader dialogue shown twice, the original 85-word speech above and the 11-word Brevity version below" },
+    { "src": "docs/nexus/example-2-prison-revolt.png", "caption": "The Rykadi Philia revolt: 72 words down to 15.", "alt": "Before and after comparison of a Rogue Trader dialogue line about a prison revolt" }
+  ],
+  "stack": ["C#", "Unity Mod Manager", ".NET 9", "Claude", "Warhammer 40,000: Rogue Trader"],
+  "ecosystem": {
+    "text": "Brevity is one of MindAttic's Rogue Trader mods. Its build and its blueprint reader come from Rogue Trader Shared, the kit every MindAttic Rogue Trader mod compiles in.",
+    "related": [
+      { "name": "Mods.RogueTrader.Shared", "text": "Game paths, packaging and the blueprint reader" },
+      { "name": "Mods.RogueTrader.Overwatch", "text": "Overwatch, Reflex Shot and Suppression for every gun" }
+    ]
+  },
+  "status": {
+    "stage": "Released",
+    "headline": "3.0.0 is live on Nexus Mods",
+    "text": "Every line of the base game and its three story DLCs is shortened and polished, and 3.0.0 is the published file. The remaining work is refreshing the Nexus page's before-and-after screenshots so they show the 3.0.0 text.",
+    "milestone": "Brevity 3.0.0 on Nexus, working, with the page's screenshots current."
+  },
+  "callToAction": "Spend your evenings playing, not reading",
+  "links": [
+    { "label": "Download on Nexus Mods", "url": "https://www.nexusmods.com/warhammer40kroguetrader/mods/651" }
+  ]
+}
