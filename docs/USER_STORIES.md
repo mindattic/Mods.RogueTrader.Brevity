@@ -301,3 +301,16 @@ _Nothing recorded yet._
 | RTB-T278 | 2026-11-27 | feature | open | Retaken in-game before/after screenshot pairs showing the 3.0.0 text | — |
 | RTB-T279 | 2026-11-27 | feature | open | The retaken screenshots replace the old ones on the live Nexus page | — |
 | RTB-T280 | 2026-11-27 | docs | open | Replace the before/after images on Nexus mod 651 with the retaken 3.0.0 pairs from RTB-T255 and update the Images section of docs/NEXUS_PAGE.md to match | — |
+| RTB-T281 | 2026-11-27 | feature | wont-do | MS-74 check #2 (exists) fails: Nexus mod 651 serves 3.0.0 | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| RTB-T282 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 8a51831 |
+| RTB-T283 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| RTB-T284 | 2026-11-30 | feature | closed | Export every dialogue line, shorten it with Claude, overlay the shorter text at runtime | built: MAT-T360 consolidation; tools/, src/BrevityMod |
+| RTB-T285 | 2026-11-30 | feature | closed | Blueprints and English strings to one JSONL row per cue or answer, skill-check labels carried | built: MAT-T360 consolidation; tools/DialogueExport |
+| RTB-T286 | 2026-11-30 | feature | closed | Per-conversation batches to Claude, validated markup, append-only cache by text hash and prompt version | built: MAT-T360 consolidation; tools/DialogueSimplify |
+| RTB-T287 | 2026-11-30 | feature | closed | The UMM mod swaps the text in memory and restores the original when turned off | built: MAT-T360 consolidation; src/BrevityMod |
+| RTB-T288 | 2026-11-30 | feature | closed | Three content releases on Nexus mod 651 with per-release change lists | built: MAT-T360 consolidation; .publish-state.json 3.0.0 |
+| RTB-T289 | 2026-11-30 | feature | closed | A Vortex-safe zip uploaded by publish.yml from a GitHub release | built: MAT-T360 consolidation; publish.yml, nexus.json |
+| RTB-T290 | 2026-11-30 | feature | closed | 1.0.0 shortened every line, 2.0.0 restored over-cut lines, 3.0.0 polished 5,633 stilted lines, each with a change list | built: MAT-T360 consolidation; c0cbbbd, docs/dialogue-polish-changes-v1..v3.md |
+| RTB-T291 | 2026-11-30 | feature | closed | capture_dialogue.py and pair_screenshots.py make before/after pairs under the Media root | built: MAT-T360 consolidation; 340d690, 58d340f |
+| RTB-T292 | 2026-11-30 | feature | open | DialogueExport and DialogueSimplify deploy Debug and Release to R:\MindAttic\Apps\Mods.RogueTrader.Brevity through the shared run menu | — |
+| RTB-T293 | 2026-11-30 | feature | open | Both tool exes land and start in R:\MindAttic\Apps\Mods.RogueTrader.Brevity\{Debug,Release} | — |

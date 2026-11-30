@@ -30,13 +30,14 @@ text at runtime, plus the export and simplify tools that produce that text.
 | Priority | Epic (ticket) | What it delivers | Features |
 |---|---|---|---|
 | 900 | RTB-T277 Nexus page refresh | Screenshots that show the 3.0.0 text, on the live page | RTB-T278 Before/after screenshots (990), RTB-T279 Live page images (980) |
+| 800 | RTB-T292 Tools on R: | DialogueExport and DialogueSimplify deployed to R:\MindAttic\Apps | RTB-T293 Tool deploy (890) |
 
-One epic: the mod itself is finished; only the page lags.
+The mod itself is finished; the page lags and the tools are not on R: yet. The complete product is in
+[SPEC.md](SPEC.md); this milestone finishes it.
 
 ## 5. Out of scope (not before this milestone)
-- Re-running the whole simplify pass or a 4.0.0 polish — only on a new player report of broken lines.
-- Open-ended "exhaustive bughunt" passes.
-- Deploying the tools to R:\MindAttic\Apps (RTB-T276) — owned by the Agency rollout MAT-T318, not this charter.
+Permanent rejections (a speculative 4.0.0 or full re-run, translations, bughunt passes) are on SPEC.md's **Never in
+the product** list. Nothing is deferred: MS-74 is the finished product.
 
 ## 6. Current verified state
 - 3.0.0 is the published file (`.publish-state.json`, `tools/releases.json`, `src/BrevityMod/Info.json`).
@@ -47,3 +48,6 @@ One epic: the mod itself is finished; only the page lags.
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/NEXUS_PAGE/tickets; Legion vote: Approve, 5/5 answering (4 providers errored), Plurality quorum, no dissent.
 - Triage: 4 open → done 0, duplicate 0, wont-do 2 (RTB-T272 bughunt, RTB-T262 not a Brevity bug), kept 1 (RTB-T255), left alone 1 (RTB-T276, under Agency MAT-T318); 1 new task (RTB-T280 swap Nexus page images).
+- 2026-11-30 — MAT-T360 consolidation: 6 open → done 0, superseded 0, wont-do 0, kept 6; RTB-T276 moved from the
+  Agency's MAT-T318 (which has no epic) into MS-74 under new epic RTB-T292; spec: built 9, active 3, next milestones 0
+  stories (MS-74 is the finished product).

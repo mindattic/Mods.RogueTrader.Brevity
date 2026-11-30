@@ -8,6 +8,12 @@ Released on Nexus Mods as **Rogue Trader Brevity**: https://www.nexusmods.com/wa
 Building needs [RogueTrader.Shared](https://github.com/mindattic/RogueTrader.Shared) checked out next to this
 repo (shared game paths, references, packaging and helpers).
 
+## Scope
+
+[SPEC.md](SPEC.md) is the complete product, built and unbuilt, with every story and its ticket;
+[RELEASE.md](RELEASE.md) is the current finish line (MS-74, Brevity 3.0.0 with a current page and the tools on R:),
+which completes it.
+
 ## Phase 1: export the dialogue
 
 ```
