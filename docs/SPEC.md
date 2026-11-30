@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+In `docs/ECOSYSTEM.md` (the workspace's source), this repo is a product in the Mods family, a Rogue Trader mod whose common build code comes from Mods.RogueTrader.Shared; its two dialogue tools install like every MindAttic app.
+
 Brevity makes Warhammer 40,000: Rogue Trader's dialogue shorter. A pipeline exports every dialogue line, an LLM
 shortens it while keeping meaning, voice and markup, and a Unity Mod Manager mod swaps the shorter English text in
 at runtime without touching the game's files. It is for players who find the game's dialogue too long. The finished
@@ -80,7 +82,7 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 - **T3.2.1 Swap the page images** — RTB-T280 — MS-74
   Acceptance: Then Nexus mod 651 shows the retaken pairs and `docs/NEXUS_PAGE.md` lists them.
 
-### E4. Tools on R: — RTB-T292 — MS-74
+### E4. Dialogue tools in the standard install — RTB-T292 — MS-74
 #### F4.1 Tool deploy — RTB-T293 — MS-74
 - **T4.1.1 Deploy the tools** — RTB-T276 — MS-74 (part of the Agency rollout MAT-T318, linked related)
   Acceptance: Then DialogueExport and DialogueSimplify exist and start in
@@ -93,6 +95,7 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 - Every release has its changed-lines list (RTB-LAW-4).
 
 ## 6. Interfaces and dependencies
+- **Platform (per `docs/ECOSYSTEM.md`):** common code: Mods.RogueTrader.Shared; shipping: the shared run menu for the tools (RTB-T292) and Nexus for the mod; the plan: MindAttic.Tickets.
 - **Mods.RogueTrader.Shared**: props, `LocalizationOverlay`, `BlueprintArchive`.
 - **Claude API** (Batches or sync) through DialogueSimplify.
 - **Nexus Mods** mod 651 through `.github/workflows/publish.yml`.
@@ -106,3 +109,4 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, the code and the ticket history; built work filed as epics RTB-T284, T288; the tools-on-R: deploy (RTB-T276) moved into MS-74 under new epic RTB-T292 | MAT-T388 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 2 renamed (RTB-T255, RTB-T292), 0 buckets dissolved, 0 requires added, 0 platform re-points | MAT-T474 |

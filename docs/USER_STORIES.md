@@ -312,5 +312,5 @@ _Nothing recorded yet._
 | RTB-T289 | 2026-11-30 | feature | closed | A Vortex-safe zip uploaded by publish.yml from a GitHub release | built: MAT-T360 consolidation; publish.yml, nexus.json |
 | RTB-T290 | 2026-11-30 | feature | closed | 1.0.0 shortened every line, 2.0.0 restored over-cut lines, 3.0.0 polished 5,633 stilted lines, each with a change list | built: MAT-T360 consolidation; c0cbbbd, docs/dialogue-polish-changes-v1..v3.md |
 | RTB-T291 | 2026-11-30 | feature | closed | capture_dialogue.py and pair_screenshots.py make before/after pairs under the Media root | built: MAT-T360 consolidation; 340d690, 58d340f |
-| RTB-T292 | 2026-11-30 | feature | open | DialogueExport and DialogueSimplify deploy Debug and Release to R:\MindAttic\Apps\Mods.RogueTrader.Brevity through the shared run menu | — |
+| RTB-T292 | 2026-11-30 | feature | open | DialogueExport and DialogueSimplify install and start from the standard MindAttic apps location, Debug and Release, through the shared run menu | — |
 | RTB-T293 | 2026-11-30 | feature | open | Both tool exes land and start in R:\MindAttic\Apps\Mods.RogueTrader.Brevity\{Debug,Release} | — |
