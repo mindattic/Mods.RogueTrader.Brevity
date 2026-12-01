@@ -1,6 +1,6 @@
 """Pair capture_dialogue.py's mod-on and mod-off screenshots of the same line into comparison images.
 
-Usage: python -I tools/pair_screenshots.py [capture folder]   (default R:\MindAttic\Media\Capture\RogueTraderBrevity; old root if only that exists)
+Usage: python -I tools/pair_screenshots.py [capture folder]   (default R:\MindAttic\Media\Capture\RogueTraderBrevity)
 
 Reads examples.md, takes the first mod-off and first mod-on screenshot of each line, and writes
 pairs/NN_<dialog>_<cue>.png: the dialogue panel with the original text above the shortened one.
@@ -10,9 +10,7 @@ import re, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-_NEW = Path(r"R:\MindAttic\Media\Capture\RogueTraderBrevity")
-_OLD = Path(r"R:\MindAttic\Capture\RogueTraderBrevity")  # pre-Media root, one-release fallback
-ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else (_OLD if not _NEW.exists() and _OLD.exists() else _NEW)
+ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(r"R:\MindAttic\Media\Capture\RogueTraderBrevity")
 # The dialogue panel's share of the window height (title bar included): the scene above it is cropped away.
 PANEL_TOP, PANEL_BOTTOM = 0.635, 0.985
 LABEL_HEIGHT = 44
