@@ -1,0 +1,7 @@
+{
+  "kind": "dotnet",
+  "projects": [
+    "tools/DialogueExport/DialogueExport.csproj",
+    "tools/DialogueSimplify/DialogueSimplify.csproj"
+  ]
+}
