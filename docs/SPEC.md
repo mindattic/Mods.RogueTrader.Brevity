@@ -109,4 +109,4 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, the code and the ticket history; built work filed as epics RTB-T284, T288; the tools-on-R: deploy (RTB-T276) moved into MS-74 under new epic RTB-T292 | MAT-T388 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: 2 renamed (RTB-T255, RTB-T292), 0 buckets dissolved, 0 requires added, 0 platform re-points | MAT-T474 |
+| 2026-11-30 | MAT-T462 single-source pass: 2 renamed (RTB-T255, RTB-T292), 0 buckets dissolved, 0 requires added, 0 platform re-points | MAT-T474 |
