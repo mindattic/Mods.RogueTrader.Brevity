@@ -53,6 +53,9 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
   reruns only send changed lines.
   Acceptance: Given a line whose markup tokens differ from the original, then it is rejected (RTB-LAW-2); given an
   unchanged line and prompt version, then it is not sent again (RTB-LAW-3).
+- **S1.2.2 DialogueSimplify through Legion (debt)** — RTB-T294 — waits on Legion's proposed M.LEGN-T145 (owner). The
+  tool keeps its own Anthropic client and reads `ANTHROPIC_API_KEY`; ECOSYSTEM gives model calls to Legion and keys to
+  Vault, as §5 already says.
 #### F1.3 Runtime overlay — RTB-T287 — built
 - **S1.3.1 Overlay in memory** — RTB-T7 — built
   As a player, I want the shorter text swapped in at runtime and the original back when I turn the mod off, so that
@@ -73,6 +76,7 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 #### F2.3 Screenshot capture tools — RTB-T291 — built
 - `tools/capture_dialogue.py` and `tools/pair_screenshots.py` make before/after pairs under the Media root
   (340d690, 58d340f).
+- **Drop the old capture root (debt)** — RTB-T295 — built. Evidence: 9b8e1d4.
 
 ### E3. Nexus page refresh (polish and release) — RTB-T277 — MS-74
 #### F3.1 Before/after screenshots — RTB-T278 — MS-74
@@ -81,6 +85,8 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 #### F3.2 Live page images — RTB-T279 — MS-74
 - **T3.2.1 Swap the page images** — RTB-T280 — MS-74
   Acceptance: Then Nexus mod 651 shows the retaken pairs and `docs/NEXUS_PAGE.md` lists them.
+- **Membrane: the page shows what 3.0.0 says** — RTB-T296 — MS-74. The retaken pairs are the live gallery, in the
+  order and with the captions the page lists (owner: game and Nexus account).
 
 ### E4. Dialogue tools in the standard install — RTB-T292 — MS-74
 #### F4.1 Tool deploy — RTB-T293 — MS-74
@@ -97,7 +103,7 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 ## 6. Interfaces and dependencies
 - **Platform (per `docs/ECOSYSTEM.md`):** common code: Mods.RogueTrader.Shared; shipping: the shared run menu for the tools (RTB-T292) and Nexus for the mod; the plan: MindAttic.Tickets.
 - **Mods.RogueTrader.Shared**: props, `LocalizationOverlay`, `BlueprintArchive`.
-- **Claude API** (Batches or sync) through DialogueSimplify.
+- **Claude API** (Batches or sync) through DialogueSimplify, its own client until RTB-T294 moves it onto MindAttic.Legion.
 - **Nexus Mods** mod 651 through `.github/workflows/publish.yml`.
 - **MindAttic.Media.Capture** for screenshots; **MindAttic.Agency** run menu and R: deploy (MAT-T318).
 
@@ -110,3 +116,4 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, the code and the ticket history; built work filed as epics RTB-T284, T288; the tools-on-R: deploy (RTB-T276) moved into MS-74 under new epic RTB-T292 | MAT-T388 |
 | 2026-11-30 | MAT-T462 single-source pass: 2 renamed (RTB-T255, RTB-T292), 0 buckets dissolved, 0 requires added, 0 platform re-points | MAT-T474 |
+| 2026-11-30 | Build-up comb (MAT-T484): debt RTB-T294 (DialogueSimplify's own model client; requires Legion's proposed M.LEGN-T145) and RTB-T295 (dead capture-root fallback); capture tools reassigned to F2.3 (R12); membrane RTB-T296 for E3 | RTB-T294 |
