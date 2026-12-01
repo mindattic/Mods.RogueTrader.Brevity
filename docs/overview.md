@@ -14,6 +14,16 @@ repo (shared game paths, references, packaging and helpers).
 [RELEASE.md](RELEASE.md) is the current finish line (MS-74, Brevity 3.0.0 with a current page and the tools on R:),
 which completes it.
 
+## Installed copies of the tools
+
+`run.bat` (or `run.ps1`) at the repo root is the shared MindAttic run menu. `.agent/publish.json` names the two tool
+projects (BrevityMod is the in-game mod and ships through Nexus instead). Option 1, Redeploy, publishes both tools to
+`R:\MindAttic\Apps\Mods.RogueTrader.Brevity\Debug` (framework-dependent) and `\Release` (self-contained win-x64
+single-file `DialogueExport.exe` and `DialogueSimplify.exe`, no .NET install needed). Each installed exe takes the same
+arguments as the `dotnet run` commands below. The first Release publish on a machine restores the .NET 9 win-x64
+runtime packs into the NuGet packages folder (`NUGET_PACKAGES`, on R: on SnowCrash). That can take many minutes while
+the drive is busy. Let it finish: stopping it throws the partial extraction away, and later publishes reuse the packs.
+
 ## Phase 1: export the dialogue
 
 ```

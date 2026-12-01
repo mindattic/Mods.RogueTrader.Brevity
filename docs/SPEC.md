@@ -88,11 +88,15 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 - **Membrane: the page shows what 3.0.0 says** — RTB-T296 — MS-74. The retaken pairs are the live gallery, in the
   order and with the captions the page lists (owner: game and Nexus account).
 
-### E4. Dialogue tools in the standard install — RTB-T292 — MS-74
-#### F4.1 Tool deploy — RTB-T293 — MS-74
-- **T4.1.1 Deploy the tools** — RTB-T276 — MS-74 (part of the Agency rollout MAT-T318, linked related)
+### E4. Dialogue tools in the standard install — RTB-T292 — built
+#### F4.1 Tool deploy — RTB-T293 — built
+- **T4.1.1 Deploy the tools** — RTB-T276 — built (part of the Agency rollout MAT-T318, linked related)
   Acceptance: Then DialogueExport and DialogueSimplify exist and start in
   `R:\MindAttic\Apps\Mods.RogueTrader.Brevity\{Debug,Release}`; BrevityMod stays on the Nexus flow.
+  Evidence: c53991c (run menu, `.agent/publish.json`); `run.ps1 -Redeploy` on 2026-12-01 wrote both folders (Release:
+  self-contained win-x64 single-file, 71 and 81 MB); each exe started from both folders and reached its own input
+  check. The first Release publish on a machine restores the net9.0 win-x64 runtime packs into `NUGET_PACKAGES`, which
+  is slow when that drive is busy; later publishes reuse them.
 
 ## 5. Non-functional requirements
 - Platform: Rogue Trader on Windows with Unity Mod Manager (Ctrl+F10); tools on .NET; English only.
@@ -117,3 +121,4 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, the code and the ticket history; built work filed as epics RTB-T284, T288; the tools-on-R: deploy (RTB-T276) moved into MS-74 under new epic RTB-T292 | MAT-T388 |
 | 2026-11-30 | MAT-T462 single-source pass: 2 renamed (RTB-T255, RTB-T292), 0 buckets dissolved, 0 requires added, 0 platform re-points | MAT-T474 |
 | 2026-11-30 | Build-up comb (MAT-T484): debt RTB-T294 (DialogueSimplify's own model client; requires Legion's proposed M.LEGN-T145) and RTB-T295 (dead capture-root fallback); capture tools reassigned to F2.3 (R12); membrane RTB-T296 for E3 | RTB-T294 |
+| 2026-12-01 | E4 built: both tools deploy to R: Debug and Release through the shared run menu; `run.ps1` seated in the ledger (7 of 7) | RTB-T276 |
