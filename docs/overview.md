@@ -17,9 +17,9 @@ which completes it.
 ## Installed copies of the tools
 
 `run.bat` (or `run.ps1`) at the repo root is the shared MindAttic run menu. `.agent/publish.json` names the two tool
-projects (BrevityMod is the in-game mod and ships through Nexus instead). Option 1, Redeploy, publishes both tools to
-`R:\MindAttic\Apps\Mods.RogueTrader.Brevity\Debug` (framework-dependent) and `\Release` (self-contained win-x64
-single-file `DialogueExport.exe` and `DialogueSimplify.exe`, no .NET install needed). Each installed exe takes the same
+projects (BrevityMod is the in-game mod and ships through Nexus instead). Option 1, Redeploy (what `/release` does), builds both tools in Release and deploys them to
+`<Release folder>\Mods.RogueTrader.Brevity` (`R:\Apps\Mods.RogueTrader.Brevity` here) as self-contained win-x64
+single-file `DialogueExport.exe` and `DialogueSimplify.exe`, no .NET install needed. Each installed exe takes the same
 arguments as the `dotnet run` commands below. The first Release publish on a machine restores the .NET 9 win-x64
 runtime packs into the NuGet packages folder (`NUGET_PACKAGES`, on R: on SnowCrash). That can take many minutes while
 the drive is busy. Let it finish: stopping it throws the partial extraction away, and later publishes reuse the packs.

@@ -22,7 +22,7 @@ shows the text players actually get, and the pipeline tools deployed on R:.
 ### 2.1 In the product
 - Dialogue export, LLM simplify with validation and an append-only cache, the runtime overlay mod.
 - Released text (1.0.0, 2.0.0, 3.0.0) with a change list per release.
-- Nexus packaging and publishing; before/after screenshot tools; the tools deployed to `R:\MindAttic\Apps`.
+- Nexus packaging and publishing; before/after screenshot tools; the tools deployed to `<Release folder>\Mods.RogueTrader.Brevity`.
 ### 2.2 Never in the product
 - Translation into other languages: English only (BIBLE §3).
 - Story, blueprint or save changes (BIBLE §3), and voice-over editing.
@@ -92,7 +92,7 @@ Status is **built** (closed ticket, with evidence) or **MS-74**: the milestone i
 #### F4.1 Tool deploy — RTB-T293 — built
 - **T4.1.1 Deploy the tools** — RTB-T276 — built (part of the Agency rollout MAT-T318, linked related)
   Acceptance: Then DialogueExport and DialogueSimplify exist and start in
-  `R:\MindAttic\Apps\Mods.RogueTrader.Brevity\{Debug,Release}`; BrevityMod stays on the Nexus flow.
+  `<Release folder>\Mods.RogueTrader.Brevity`; BrevityMod stays on the Nexus flow.
   Evidence: c53991c (run menu, `.agent/publish.json`); `run.ps1 -Redeploy` on 2026-12-01 wrote both folders (Release:
   self-contained win-x64 single-file, 71 and 81 MB); each exe started from both folders and reached its own input
   check. The first Release publish on a machine restores the net9.0 win-x64 runtime packs into `NUGET_PACKAGES`, which

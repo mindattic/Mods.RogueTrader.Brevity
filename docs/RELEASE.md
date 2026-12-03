@@ -30,7 +30,7 @@ text at runtime, plus the export and simplify tools that produce that text.
 | Priority | Epic (ticket) | What it delivers | Features |
 |---|---|---|---|
 | 900 | RTB-T277 Nexus page refresh | Screenshots that show the 3.0.0 text, on the live page | RTB-T278 Before/after screenshots (990), RTB-T279 Live page images (980) |
-| 800 | RTB-T292 Tools on R: | DialogueExport and DialogueSimplify deployed to R:\MindAttic\Apps | RTB-T293 Tool deploy (890) |
+| 800 | RTB-T292 Tools on R: | DialogueExport and DialogueSimplify deployed to the Release folder | RTB-T293 Tool deploy (890) |
 
 The mod itself is finished; the page lags and the tools are not on R: yet. The complete product is in
 [SPEC.md](SPEC.md); this milestone finishes it.
