@@ -11,10 +11,14 @@ Rogue Trader Brevity
 
 ## Version
 
-3.0.0 (upload `dist/RogueTraderBrevity-3.0.0.zip` as a new file version)
+4.0.0 (upload `dist/RogueTraderBrevity-4.0.0.zip` as a new file version)
 
 ## Changelog
 
+- **4.0.0:** Shortens the new **Processional of the Damned** DLC: 4,739 lines, 148 thousand words down to 50
+  thousand (66% less, about 6.5 hours of reading saved), under the same rules and polish as 3.0.0. Lines that
+  game patches added or changed in the base game and the other DLCs are shortened too. The page now shows the
+  words and reading hours cut for each campaign. Full list: `docs/dialogue-polish-changes-v4.md`.
 - **3.0.0:** Polished 5,633 lines that the shortening had cut into stilted or broken English: missing
   words put back, fragments joined into real sentences, characters' voices and in-setting words restored
   (no more "burn" where the original said "incinerate"), and lines that had lost their meaning repaired.
@@ -31,9 +35,9 @@ User Interface (alternative: Miscellaneous)
 
 ## Summary (max 350 characters)
 
-Cuts the reading in Rogue Trader's dialogue by ~65%, including all three story DLCs. NPC speeches, narration and
-answer options are rewritten shorter, 1.28 million words (~85 hours) down to 441 thousand (~29 hours), every story
-beat, choice and skill check stays the same. Toggle it in-game with Ctrl+F10. Safe to add or remove mid-playthrough.
+Cuts the reading in Rogue Trader's dialogue by 66%, including all four story DLCs. NPC speeches, narration and
+answers are rewritten shorter: 1.42 million words (~94 hours) down to 477 thousand (~32 hours), every story beat,
+choice and skill check kept. Toggle it in-game with Ctrl+F10. Safe to add or remove mid-playthrough.
 
 ## Tags
 
@@ -76,18 +80,23 @@ editor's top right corner, which converts BBCode.
 Rogue Trader has some of the longest dialogue in any CRPG. Characters often take a full paragraph to say something that fits in a sentence. Brevity rewrites the game's dialogue to be shorter while keeping what happens, what each character wants and every choice you make.
 
 [list]
-[*][b]39,650[/b] lines rewritten, covering the base game and all three story DLCs:
-[list]
-[*]Base game: 26,867 lines
-[*][b]Void Shadows[/b]: 4,918 lines
-[*][b]Lex Imperialis[/b]: 3,550 lines
-[*][b]The Infinite Museion[/b]: 4,315 lines
-[/list]
+[*][b]44,526[/b] lines rewritten, covering the base game and all four story DLCs
 [*]NPC lines and narration: [b]70% fewer words[/b]
-[*]Your answer options: [b]43% fewer words[/b], kept closer to the original so you always know what you're choosing
-[*]All dialogue: [b]1.28 million words down to 441 thousand (65.5% less)[/b], about 85 hours of reading down to roughly 29
+[*]Your answer options: [b]44% fewer words[/b], kept closer to the original so you always know what you're choosing
+[*]All dialogue: [b]1.42 million words down to 477 thousand (66% less)[/b], about [b]94 hours of reading down to 32[/b]
 [*]Shorter, not worse: every shortened line was reviewed again in 3.0.0 so it reads as fluent English in the speaker's own voice
 [/list]
+
+[b]Reading cut, per campaign[/b] (hours at an average 250 words a minute):
+[table]
+[tr][th]Campaign[/th][th]Lines[/th][th]Words cut[/th][th]Reading time[/th][th]Hours saved[/th][/tr]
+[tr][td]Base game[/td][td]26,731[/td][td]67%[/td][td]58 h → 19 h[/td][td][b]39 h[/b][/td][/tr]
+[tr][td]Void Shadows[/td][td]5,034[/td][td]66%[/td][td]10 h → 3.4 h[/td][td][b]6.7 h[/b][/td][/tr]
+[tr][td]Lex Imperialis[/td][td]3,638[/td][td]65%[/td][td]7.1 h → 2.5 h[/td][td][b]4.6 h[/b][/td][/tr]
+[tr][td]The Infinite Museion[/td][td]4,384[/td][td]66%[/td][td]9.3 h → 3.1 h[/td][td][b]6.1 h[/b][/td][/tr]
+[tr][td]Processional of the Damned[/td][td]4,739[/td][td]66%[/td][td]9.9 h → 3.4 h[/td][td][b]6.5 h[/b][/td][/tr]
+[tr][td][b]All dialogue[/b][/td][td][b]44,526[/b][/td][td][b]66%[/b][/td][td][b]94 h → 32 h[/b][/td][td][b]63 h[/b][/td][/tr]
+[/table]
 
 The same line in game, original above and Brevity below:
 
@@ -136,7 +145,7 @@ The same line in game, original above and Brevity below:
 [size=5][b]Requirements[/b][/size]
 [list]
 [*]Warhammer 40,000: Rogue Trader, with the game language set to English.
-[*]Nothing else. Unity Mod Manager is built into the game, and no DLC is required. If you own Void Shadows, Lex Imperialis or The Infinite Museion, their dialogue is shortened too, with nothing extra to install.
+[*]Nothing else. Unity Mod Manager is built into the game, and no DLC is required. If you own Void Shadows, Lex Imperialis, The Infinite Museion or Processional of the Damned, their dialogue is shortened too, with nothing extra to install.
 [*]Compatible with mods that don't change dialogue text. A mod that also replaces English dialogue will conflict on the lines both change.
 [/list]
 

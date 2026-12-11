@@ -3,11 +3,11 @@
   "name": "Rogue Trader Brevity",
   "kind": "mod",
   "tagline": "All of Rogue Trader's story, in a third of the reading.",
-  "summary": "A Warhammer 40,000: Rogue Trader mod that swaps the game's dialogue for shorter rewrites at runtime: about 1.28 million words down to 441 thousand, base game and all three story DLCs, with every choice, skill check and story beat intact.",
+  "summary": "A Warhammer 40,000: Rogue Trader mod that swaps the game's dialogue for shorter rewrites at runtime: about 1.42 million words down to 477 thousand (66% less, 94 hours of reading down to 32), base game and all four story DLCs, with every choice, skill check and story beat intact.",
   "pitchTitle": "Same story. Far less scrolling.",
   "pitch": [
-    "Rogue Trader has some of the longest dialogue in any CRPG. Characters often take a full paragraph to say something that fits in a sentence. Brevity rewrites the game's dialogue to be shorter while keeping what happens, what each character wants and every choice you make: about 85 hours of reading becomes roughly 29.",
-    "NPC lines and narration lose about 70% of their words. Your answer options lose about 43%, kept deliberately closer to the original so you always know what you are choosing. Version 3.0.0 reviewed the shortened lines again so they read as fluent English in each speaker's own voice, with in-setting words restored.",
+    "Rogue Trader has some of the longest dialogue in any CRPG. Characters often take a full paragraph to say something that fits in a sentence. Brevity rewrites the game's dialogue to be shorter while keeping what happens, what each character wants and every choice you make: about 94 hours of reading becomes roughly 32.",
+    "NPC lines and narration lose about 70% of their words. Your answer options lose about 44%, kept deliberately closer to the original so you always know what you are choosing. Version 3.0.0 reviewed the shortened lines again so they read as fluent English in each speaker's own voice, with in-setting words restored.",
     "Nothing on disk changes. When the English text loads, the mod writes the shorter lines into the game's localization pack in memory. Press Ctrl+F10 to switch it off and the original text is back at once, even mid-conversation. It never touches your saves, so it is safe to add or remove at any point in a playthrough."
   ],
   "audience": [
@@ -17,7 +17,7 @@
     { "title": "Modders", "text": "The export, simplify and overlay pipeline is open source and documented, from blueprint extraction to the runtime mod." }
   ],
   "features": [
-    { "title": "39,650 lines rewritten", "text": "The base game (26,867 lines) and all three story DLCs: Void Shadows, Lex Imperialis and The Infinite Museion. DLC lines apply when you own the DLC." },
+    { "title": "44,526 lines rewritten", "text": "The base game (26,731 lines, 39 hours of reading saved) and all four story DLCs: Void Shadows (6.7 hours saved), Lex Imperialis (4.6), The Infinite Museion (6.1) and Processional of the Damned (6.5). DLC lines apply when you own the DLC." },
     { "title": "Only the text changes", "text": "Every choice, skill check, conviction shift and consequence is untouched, and answer tags such as skill checks stay exactly as they were." },
     { "title": "Live toggle", "text": "Ctrl+F10 switches between short and full text, even mid-conversation, so you can read a scene you care about in full." },
     { "title": "Save-safe", "text": "The text is swapped in memory while the game runs. Your saves and the game's files are never written." },
@@ -54,7 +54,7 @@
   "status": {
     "stage": "Released",
     "headline": "3.0.0 is live on Nexus Mods",
-    "text": "Every line of the base game and its three story DLCs is shortened and polished, and 3.0.0 is the published file. The remaining work is refreshing the Nexus page's before-and-after screenshots so they show the 3.0.0 text.",
+    "text": "Every line of the base game and its four story DLCs, Processional of the Damned included, is shortened and polished in 4.0.0. The remaining work is refreshing the Nexus page's before-and-after screenshots.",
     "milestone": "Brevity 3.0.0 on Nexus, working, with the page's screenshots current."
   },
   "callToAction": "Spend your evenings playing, not reading",

@@ -2,7 +2,7 @@
   "Id": "RogueTraderBrevity",
   "DisplayName": "Rogue Trader Brevity",
   "Author": "MindAttic",
-  "Version": "3.0.0",
+  "Version": "4.0.0",
   "ManagerVersion": "0.25.0",
   "AssemblyName": "RogueTraderBrevity.dll",
   "EntryMethod": "RogueTraderBrevity.Main.Load"

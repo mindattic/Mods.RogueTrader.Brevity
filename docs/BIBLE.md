@@ -13,7 +13,7 @@ Brevity makes Warhammer 40,000: Rogue Trader's dialogue shorter by swapping in L
 runtime, without touching the game's files.
 
 ## 2. The product promise {#RTB-§2}
-- Every NPC line, narration and answer option of the base game and all three story DLCs has a shorter version.
+- Every NPC line, narration and answer option of the base game and all four story DLCs (Processional of the Damned since 4.0.0) has a shorter version.
 - Lines keep their meaning, the speaker's voice and in-setting words; markup tokens survive.
 - Turning the mod off restores the original text at once, even mid-conversation.
 

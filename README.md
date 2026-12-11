@@ -1,7 +1,7 @@
 <!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # Mods.RogueTrader.Brevity
 
-A Warhammer 40,000: Rogue Trader mod that swaps the game's dialogue for shorter rewrites at runtime: about 1.28 million words down to 441 thousand, base game and all three story DLCs, with every choice, skill check and story beat intact.
+A Warhammer 40,000: Rogue Trader mod that swaps the game's dialogue for shorter rewrites at runtime: about 1.42 million words down to 477 thousand (66% less, 94 hours of reading down to 32), base game and all four story DLCs, with every choice, skill check and story beat intact.
 
 ## [Read the documentation &rarr;](https://mindattic.com/wiki/docs/index.php?title=Mods.RogueTrader.Brevity)
 
