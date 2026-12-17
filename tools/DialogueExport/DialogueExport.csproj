@@ -2,6 +2,7 @@
 
   <!-- Game paths and the shared blueprint reader come from Mods.RogueTrader.Shared, checked out next to this repo. -->
   <PropertyGroup>
+    <ApplicationIcon>..\..\assets\icon.ico</ApplicationIcon>
     <RogueTraderShared Condition="'$(RogueTraderShared)' == '' and Exists('$(MSBuildThisFileDirectory)..\..\..\Mods.RogueTrader.Shared')">$(MSBuildThisFileDirectory)..\..\..\Mods.RogueTrader.Shared</RogueTraderShared>
     <!-- From a worktree under <repo>\.worktrees\<name> the sibling checkout is two levels further up. -->
     <RogueTraderShared Condition="'$(RogueTraderShared)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\..\Mods.RogueTrader.Shared</RogueTraderShared>
